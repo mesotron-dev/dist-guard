@@ -1,0 +1,10 @@
+# ===================================================================
+# Clean Glob for the DistGuard Fossil SCM Repository
+# ===================================================================
+# See: https://fossil-scm.org/home/doc/trunk/www/settings.wiki
+# --- Elixir & Mix Build Artifacts ---
+_build/
+# --- Test & Coverage Artifacts ---
+cover/
+# --- Erlang/BEAM Runtime Artifacts ---
+erl_crash.dump

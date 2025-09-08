@@ -1,0 +1,21 @@
+# ===================================================================
+# Binary Glob for the DistGuard Fossil SCM Repository
+# ===================================================================
+# See: https://fossil-scm.org/home/doc/trunk/www/settings.wiki
+# --- Common Image Formats ---
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+# --- Font Files ---
+*.woff
+*.woff2
+*.ttf
+*.otf
+*.eot
+# --- Archives ---
+# Note: Archives should generally not be committed, but this prevents
+# diffing if one is added for a specific reason.
+*.zip
+*.tar.gz

@@ -1,0 +1,9 @@
+# ===================================================================
+# Empty Dirs for the DistGuard Fossil SCM Repository
+# ===================================================================
+# This maintains the standard Elixir project structure.
+# See: https://fossil-scm.org/home/doc/trunk/www/settings.wiki
+lib
+test
+priv
+config

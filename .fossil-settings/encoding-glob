@@ -1,0 +1,8 @@
+# ===================================================================
+# Encoding Glob for the DistGuard Fossil SCM Repository
+# ===================================================================
+# See: https://fossil-scm.org/home/doc/trunk/www/settings.wiki
+*.ex
+*.exs
+*.md
+*.toml
